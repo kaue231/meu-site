@@ -1,0 +1,35 @@
+h1{
+    color: rgb(248, 175, 214);
+    font-size: 50px;
+    text-align: center;
+}
+h2{
+    color: rgb(201, 158, 250);
+    font-size: 50px;
+    text-align: center;
+}
+img{
+    width: 220px;
+}
+div{
+    text-align: center
+}
+.formulario textarea{ width 77%}
+body{
+    .formulario input[type "submit"]
+    background-color: beige ;
+}
+.formulario input[type="submit"]{
+    background-color: rgb(88, 207, 243);
+    color: rgb(155, 96, 250);
+    border: none;
+    padding: 5px 5px;
+}
+.formulario input[type="submit"]hover{
+    background-color: rgb(252, 10, 252);
+    color: rgb(253, 5, 129);
+}
+.formlario input {
+    margin-bottom: 10px;
+    padding: 8px;
+}
